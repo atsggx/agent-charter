@@ -20,7 +20,7 @@ of those ways done by hand. The ones worth naming, as of November 2026:
 | [LifeOS](https://github.com/danielmiessler/LifeOS) | a constitution, 97 skills, and `USER`/`MEMORY` scaffolds in its own config root | goals and identity, plus breadth across research and writing | fits the harness it runs on, and keeps one store instead of two |
 | Mem0, Zep, Letta | facts extracted automatically into a vector or graph store | recall at scale | readable, diffable, versioned, and no service to run |
 | [grill-with-docs](https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md) | a glossary and decision records in the repo | a paper trail for one change | runs unasked, and outlives the session |
-| This file | 29 skills in a folder, edited by the agent | a readable, auditable store with no runtime | — |
+| This file | 33 skills in a folder, edited by the agent | a readable, auditable store with no runtime | — |
 
 Each cell in the last column is one axis, not a verdict. On capture, recall and
 consolidation, Hermes beats this file outright.
@@ -63,11 +63,11 @@ stale and contradicts itself.
 
 | What | Number |
 |---|---|
-| Skill folders | 29 |
-| Files inside them | 522 |
+| Skill folders | 33 |
+| Files inside them | 526 |
 | Size | 27.8 MiB |
-| Last changed between | June 22 and November 28, 2026 |
-| Written by hand (the rest are copied from vendor docs) | 20 of 29 |
+| Last changed between | June 22 and December 4, 2026 |
+| Written by hand (the rest are copied from vendor docs) | 24 of 33 |
 | Longer than 500 lines | 1 |
 | Descriptions over the 1024-character limit | 0 |
 

@@ -46,12 +46,12 @@
   they can be re-measured and pruned. Write each rule so it generalizes—it must
   tell the agent how to act on its own, not merely what went wrong once, so the
   user is never needed to police the same mistake twice.
-- Every rule here is one of five kinds: something only the user can supply (a
+- Every rule here is one of six kinds: something only the user can supply (a
   preference, a trusted source, what a word means); a guard that requires
   evidence or approval before an irreversible step; a verified gotcha about a
-  tool; an exact contract such as a path, flag or output shape; or a safety
-  gate. A procedural step is none of those until it is rewritten as the
-  outcome it protects.
+  tool; an exact contract such as a path, flag or output shape; an evidence
+  standard for what may be called verified; or a safety gate. A procedural
+  step is none of those until it is rewritten as the outcome it protects.
 - Never edit this file on your own. AGENTS.md is the user's instruction set,
   not agent state: propose the change with its exact wording and wait for
   approval before writing it.
@@ -78,3 +78,12 @@
   drift as requiring a fresh check in the turn it is used.
 - Sweep your own claims: when evidence contradicts advice already given,
   correct the advice and everything built on it, without being asked.
+
+## Work tracking
+
+- Work items live in the project's Gitea issues, not in conversation. File,
+  claim and close them there; the agent creates a private repo per project on
+  demand.
+- The user does not review changes. An agent may merge its own reviewed work
+  once tests pass, and must surface a change that touches CI configuration,
+  credentials or branch protection instead of merging it.
