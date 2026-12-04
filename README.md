@@ -20,7 +20,7 @@ of those ways done by hand. The ones worth naming, as of November 2026:
 | [LifeOS](https://github.com/danielmiessler/LifeOS) | a constitution, 97 skills, and `USER`/`MEMORY` scaffolds in its own config root | goals and identity, plus breadth across research and writing | fits the harness it runs on, and keeps one store instead of two |
 | Mem0, Zep, Letta | facts extracted automatically into a vector or graph store | recall at scale | readable, diffable, versioned, and no service to run |
 | [grill-with-docs](https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md) | a glossary and decision records in the repo | a paper trail for one change | runs unasked, and outlives the session |
-| This file | 33 skills in a folder, edited by the agent | a readable, auditable store with no runtime | — |
+| This file | 34 skills in a folder, edited by the agent | a readable, auditable store with no runtime | — |
 
 Each cell in the last column is one axis, not a verdict. On capture, recall and
 consolidation, Hermes beats this file outright.
@@ -63,11 +63,11 @@ stale and contradicts itself.
 
 | What | Number |
 |---|---|
-| Skill folders | 33 |
-| Files inside them | 526 |
+| Skill folders | 34 |
+| Files inside them | 527 |
 | Size | 27.8 MiB |
 | Last changed between | June 22 and December 4, 2026 |
-| Written by hand (the rest are copied from vendor docs) | 24 of 33 |
+| Written by hand (the rest are copied from vendor docs) | 25 of 34 |
 | Longer than 500 lines | 1 |
 | Descriptions over the 1024-character limit | 0 |
 
@@ -140,4 +140,4 @@ verification, source depth and how a refusal is handled.
 
 Four skills behind the counts above also began as LifeOS skills (`Presentation`,
 `StoryExplanation`, `WriteStory`, `HTML`) and were rewritten to run here
-without LifeOS's TypeScript tools.
+without LifeOS's TypeScript tools. `code-review` comes from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT), without its setup command or tracker plumbing.

@@ -1,6 +1,6 @@
 # Skills inventory
 
-Generated from `~\.config\opencode\skills` on 2026-12-04T16:18:00.297Z.
+Generated from `~\.config\opencode\skills` on 2026-12-04T16:26:38.841Z.
 
 Every number below is re-derivable:
 
@@ -16,13 +16,13 @@ so regenerating the report cannot leak what it measures.
 
 | Measure | Value |
 |---|---|
-| Skills | 33 |
-| Files | 526 |
-| Bytes | 28491.3 KB |
+| Skills | 34 |
+| Files | 527 |
+| Bytes | 28495.3 KB |
 | Oldest last-modified | 2026-06-22 |
 | Newest last-modified | 2026-12-04 |
-| Skills with a `SKILL.md` | 33 |
-| Hand-written (no references/, scripts/, assets/) | 24 |
+| Skills with a `SKILL.md` | 34 |
+| Hand-written (no references/, scripts/, assets/) | 25 |
 | Vendored or script-backed | 9 |
 
 ## Per skill
@@ -35,6 +35,7 @@ so regenerating the report cannot leak what it measures.
 | `cloudflare-email-service` | 6 | 43.1 KB | 101 | 508 | 2026-06-22 | references |
 | `cloudflare-one` | 1 | 21.8 KB | 174 | 323 | 2026-06-22 | flat |
 | `cloudflare-one-migrations` | 1 | 12.1 KB | 108 | 187 | 2026-06-22 | flat |
+| `code-review` | 1 | 4.1 KB | 69 | 336 | 2026-12-04 | flat |
 | `discord-vencord` | 80 | 24950.6 KB | 97 | 354 | 2026-11-16 | scripts |
 | `durable-objects` | 4 | 27.8 KB | 184 | 382 | 2026-06-22 | references |
 | `fiction-dev` | 1 | 1.8 KB | 29 | 420 | 2026-12-04 | flat |
