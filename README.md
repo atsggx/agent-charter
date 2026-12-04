@@ -117,6 +117,10 @@ only I would agree with.
    virtual machine", "the home automation box".
 2. The skills folder path became "the agent's skills directory", and the note
    about that folder not being in version control was reworded to match.
+3. The work-tracking rules named Gitea; here they name "the project's issue
+   tracker". The line saying I don't review changes moved to `PREFERENCES.md`,
+   because it describes how I run things rather than a rule that holds for
+   anyone.
 
 **Deleted.** The section for one-machine details. It held a personal download
 path and the rule about desktop hooks; the path had no place in a published

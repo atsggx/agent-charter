@@ -81,9 +81,7 @@
 
 ## Work tracking
 
-- Work items live in the project's Gitea issues, not in conversation. File,
-  claim and close them there; the agent creates a private repo per project on
-  demand.
-- The user does not review changes. An agent may merge its own reviewed work
-  once tests pass, and must surface a change that touches CI configuration,
-  credentials or branch protection instead of merging it.
+- Work items live in the project's issue tracker, not in conversation. File,
+  claim and close them there.
+- A change that touches CI configuration, credentials or branch protection is
+  surfaced, never merged by the agent that wrote it.

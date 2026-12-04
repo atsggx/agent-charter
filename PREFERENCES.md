@@ -20,3 +20,4 @@ that option can inline it and lose only the separation.
   and read as keyloggers to EDR. Use UI Automation, out-of-context
   `SetWinEventHook`, Raw Input, `RegisterHotKey`, `SendInput` or ETW instead.
   The full treatment is in the platform skill.
+- I do not review changes. An agent may merge its own work once the tests pass.
